@@ -1,0 +1,126 @@
+.login-container {
+  width: 25rem;
+  border: 0.7px solid #e6e7ef;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background-color: #ffffff;
+  padding: 40px 20px;
+}
+.login-container h2 {
+  font-size: 2rem;
+  color: #31206e;
+}
+.social-btns {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  width: 90%;
+  margin-block: 15px;
+}
+.social-btns button {
+  width: 7rem;
+  padding: 4px 20px;
+  height: 45px;
+  line-height: 45px;
+  text-align: center;
+  border-radius: 5px;
+  color: white;
+  text-align: center;
+  border: none;
+  font-size: 1.5rem;
+}
+.social-btns .google-btn {
+  border: 1px solid #ecedef;
+  background-color: #ffffff;
+}
+.social-btns .facebook-btn {
+  background-color: #1877f2;
+}
+.social-btns .github-btn {
+  background-color: #2f363d;
+}
+
+.input-fields {
+  width: 90%;
+}
+.input-fields label {
+  color: #c0c2cc;
+  font-size: 0.9rem;
+}
+.input-fields input {
+  border: 1px solid #f3f3f5;
+  border-radius: 7px;
+  outline: none;
+  padding-left: 10px;
+  font-size: 0.5rem;
+  height: 40px;
+  width: 100%;
+  margin-top: 5px;
+}
+
+.input-fields input:focus {
+  outline-width: 1.5px;
+  outline-style: solid;
+  outline-color: #787878;
+}
+
+.password-container {
+  margin-top: 20px;
+}
+
+.Forgot-text {
+  color: #7554e7;
+  font-size: 0.9rem;
+  margin-block: 10px;
+  font-weight: 700;
+}
+.login-btn {
+  background-color: #673de6;
+  border: none;
+  width: 90%;
+  padding: 15px 0px;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 0.9rem;
+  margin-block: 10px;
+}
+.Cant-access-account {
+  color: #7244e6;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-block: 20px;
+}
+
+.Signup {
+  font-size: 0.9rem;
+}
+.Signup a {
+  color: #7244e6;
+  font-weight: 700;
+}
+
+/* Or text with  lines by the side */
+
+.hr-text {
+  display: flex;
+  align-items: center;
+  width: 90%;
+  margin: 20px 0;
+  text-align: center;
+}
+.hr-text span {
+  margin: 0 5px;
+  font-size: 0.9rem;
+  color: #b1acc3;
+  font-weight: 600;
+}
+
+.hr-text::before,
+.hr-text::after {
+  content: '';
+  width: 10rem;
+  border-bottom: 2px solid #f3f3f5;
+}

@@ -2,8 +2,7 @@ import Login from './components/Login.jsx';
 import './index.css';
 const App = () => {
   return (
-    <div>
-      <button>Login page</button>
+    <div className="App">
       <Login />
     </div>
   );
