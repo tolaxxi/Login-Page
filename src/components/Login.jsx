@@ -2,9 +2,16 @@ import './Login.css';
 import { FcGoogle } from 'react-icons/fc';
 import { FaFacebook } from 'react-icons/fa';
 import { BsGithub } from 'react-icons/bs';
-import { MdOutlineHorizontalRule } from 'react-icons/md';
+import { useState } from 'react';
+import { BiHide, BiShow } from 'react-icons/bi';
 
 const Login = () => {
+  const [passwordVisible, setPasswordVisible] = useState(true);
+
+  function togglePassword() {
+    setPasswordVisible(!passwordVisible);
+  }
+
   return (
     <section className="login-container">
       <h2>Log in</h2>
@@ -20,7 +27,7 @@ const Login = () => {
         </button>
       </div>
 
-      <div class="hr-text">
+      <div className="hr-text">
         <span>Or</span>
       </div>
 
@@ -32,7 +39,12 @@ const Login = () => {
 
         <div className="password-container">
           <label htmlFor="">password</label>
-          <input type="text" />
+          <div className="password-input">
+            <input type={passwordVisible ? 'text' : 'password'} />
+            <button onClick={togglePassword} className="password-visibility-button">
+              {passwordVisible ? <BiHide /> : <BiShow />}
+            </button>
+          </div>
         </div>
         <p className="Forgot-text">Forgot password?</p>
       </div>

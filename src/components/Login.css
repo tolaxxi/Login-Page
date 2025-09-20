@@ -55,7 +55,7 @@
   border-radius: 7px;
   outline: none;
   padding-left: 10px;
-  font-size: 0.5rem;
+  font-size: 0.9rem;
   height: 40px;
   width: 100%;
   margin-top: 5px;
@@ -123,4 +123,16 @@
   content: '';
   width: 10rem;
   border-bottom: 2px solid #f3f3f5;
+}
+.password-input {
+  position: relative;
+}
+.password-visibility-button {
+  position: absolute;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  top: 15px;
+  color: #7a7c8c;
+  right: 10px;
 }
